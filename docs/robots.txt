@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bouldergame.dev/sitemap.xml
