@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Join a community of game makers in Boulder, Colorado.">
+  <meta name="theme-color" content="#101419">
+  <meta property="og:title" content="Docs · Boulder Game Dev">
+  <meta property="og:description" content="Join a community of game makers in Boulder, Colorado.">
+  <meta property="og:image" content="http://www.bouldergame.dev/assets/og-image.png">
+  <title>Docs · Boulder Game Dev</title>
+  <link rel="canonical" href="http://www.bouldergame.dev/docs/">
+  <link rel="icon" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../" aria-label="Boulder Game Dev home"><img src="../assets/favicon.svg" width="31" height="31" alt="">Boulder Game Dev</a>
+      <nav class="navigation" aria-label="Main navigation"><a href="../start/">Quickstart</a><a href="../docs/" aria-current="page">Docs</a><a href="https://github.com/bouldergamedev/bouldergamedev.github.io">GitHub</a></nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="docs-layout wrap">
+  <aside class="on-page">
+    <nav aria-label="On this page">
+      <details open><summary>Community</summary><div class="on-page-subsections" role="group" aria-label="Community topics"><a href="#community">Join the conversation</a>
+<a href="#directory">Find the group online</a></div></details>
+      <details open><summary>Events</summary><div class="on-page-subsections" role="group" aria-label="Events topics"><a href="#events">Check the event listing</a>
+<a href="#first-event">Prepare for a first meetup</a></div></details>
+      <details open><summary>Projects</summary><div class="on-page-subsections" role="group" aria-label="Projects topics"><a href="#projects">Share a work in progress</a>
+<a href="#collaborate">Find a collaborator</a></div></details>
+      <details open><summary>Website</summary><div class="on-page-subsections" role="group" aria-label="Website topics"><a href="#website">Play the Flatirons climb</a>
+<a href="#controls">Control the climber</a>
+<a href="#source">View the site source</a></div></details>
+    </nav>
+  </aside>
+  <article class="article">
+    <h1 class="visually-hidden">Docs</h1>
+<link rel="stylesheet" href="../assets/climb.css">
+<section>
+  <h2 id="community">Community</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="discord">Join the conversation</h3>
+<p><a href="https://discord.gg/AhvndYnQAG">Join Discord</a> to find the conversation. Introduce yourself, ask a development question, or share what you are working on.</p>
+</section>
+<section>
+  <h3 id="directory">Find the group online</h3>
+<p>The <a href="https://linktr.ee/bouldergamedev">link directory</a> gathers the group’s Discord, Meetup, website, and <a href="https://github.com/bouldergamedev">GitHub organization</a>.</p>
+</section>
+</div>
+</section>
+<section>
+  <h2 id="events">Events</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="listings">Check the event listing</h3>
+<p>Visit <a href="https://www.meetup.com/bouldergamedev/">Boulder Game Dev on Meetup</a>. Open the specific listing before you head out for location, timing, and any event-specific details.</p>
+</section>
+<section>
+  <h3 id="first-event">Prepare for a first meetup</h3>
+<p>A short introduction is plenty. If you bring something to show, prepare a quick way to explain it and a version that is easy to start.</p>
+</section>
+</div>
+</section>
+<section>
+  <h2 id="projects">Projects</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="share">Share a work in progress</h3>
+<p>Tell people what the project is, what you have tried, and where you want feedback. If you share a build, include the supported platform and controls. Screenshot or video is helpful for work early in development.</p>
+</section>
+<section>
+  <h3 id="collaborate">Find a collaborator</h3>
+<p>Describe the idea, what you can contribute, and what help you’re looking for. If you have a prototype or a time frame in mind, share those too.</p>
+</section>
+</div>
+</section>
+<section>
+  <h2 id="website">Website</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="climb">Play the Flatirons climb</h3>
+<p>Reach the summit flag by moving across platforms and swinging with your hook. Focus the game to use keys. Touch controls appear on smaller or touch screens.</p><div class="mountain-experience">
+  <div class="landscape-frame">
+    <img src="../assets/landscape.webp" width="900" height="800" alt="The pixel-art Flatirons and pine forest at sunset" loading="lazy">
+    <canvas id="mountain-game" width="900" height="800" tabindex="0" aria-label="Flatirons climbing game" aria-describedby="game-instructions">The climbing game uses an HTML canvas.</canvas>
+    <div class="summit-message" hidden><strong>Great climb!</strong><button id="climb-again" class="button secondary" type="button">Play again</button></div>
+  </div>
+  <div class="game-controls" role="group" aria-label="Game controls" hidden>
+    <div class="movement-controls">
+      <button type="button" data-action="left" aria-label="Move or swing left">←</button>
+      <button type="button" data-action="up" aria-label="Jump or retract cable">↑</button>
+      <button type="button" data-action="down" aria-label="Extend cable">↓</button>
+      <button type="button" data-action="right" aria-label="Move or swing right">→</button>
+    </div>
+    <button type="button" data-action="hook" aria-label="Fire hook or launch">A</button>
+  </div>
+  <p id="game-instructions">← → / A D move · ↑ jump · Space fires 45° forward · Space again to launch.</p>
+  <p class="visually-hidden" id="game-status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="../assets/climb.js"></script>
+</section>
+<section>
+  <h3 id="controls">Control the climber</h3>
+<p>On a keyboard, use left and right or A and D to move and swing. Up jumps or retracts the rope, and down extends it. Press Space to shoot the hook and again to launch from your swing. S releases it. On touch, use the arrow buttons and A to shoot or launch.</p>
+</section>
+<section>
+  <h3 id="source">View the site source</h3>
+<p>Open the <a href="https://github.com/bouldergamedev/bouldergamedev.github.io">GitHub repository</a> to see how the public site is published.</p>
+</section>
+</div>
+</section>
+
+  </article>
+</div>
+  </main>
+</body>
+</html>
